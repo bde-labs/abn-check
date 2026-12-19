@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abn-check"
+version = "0.1.0"
+description = "Check one saved Australian Business Number with the published modulus 89 weights."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["abn", "australian-business-number", "checksum", "modulus-89", "identifier", "offline"]
+
+[project.scripts]
+abn-check = "abn_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/abn-check"
+Repository = "https://github.com/bde-labs/abn-check"
+Issues = "https://github.com/bde-labs/abn-check/issues"
+
+[tool.setuptools]
+packages = ["abn_check"]
